@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/pii-detection-and-redaction-quality-suite/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/pii-detection-and-redaction-quality-suite
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 13 items
+
+tests/test_detectors.py::test_regex_nails_structured_but_misses_names PASSED [  7%]
+tests/test_detectors.py::test_dictionary_catches_only_common_names PASSED [ 15%]
+tests/test_detectors.py::test_ner_over_redacts_decoys PASSED             [ 23%]
+tests/test_detectors.py::test_layered_has_the_best_recall PASSED         [ 30%]
+tests/test_detectors.py::test_recall_utility_tradeoff PASSED             [ 38%]
+tests/test_detectors.py::test_weighted_risk_rewards_catching_high_sensitivity PASSED [ 46%]
+tests/test_generate.py::test_shapes_and_pii_rate PASSED                  [ 53%]
+tests/test_generate.py::test_determinism PASSED                          [ 61%]
+tests/test_generate.py::test_all_pii_types_present PASSED                [ 69%]
+tests/test_generate.py::test_structured_pii_is_format_matchable PASSED   [ 76%]
+tests/test_generate.py::test_non_pii_has_no_type PASSED                  [ 84%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 92%]
+tests/test_runner.py::test_no_single_detector_suffices PASSED            [100%]
+
+============================== 13 passed in 2.07s ==============================
